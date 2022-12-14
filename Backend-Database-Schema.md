@@ -1,4 +1,4 @@
-### users
+### Users
 |column name    | data type          | constraints  |
 | ------------- |:-------------:| -----:|
 | id    | int | primary key, auto increment|
