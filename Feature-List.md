@@ -1,4 +1,14 @@
 # Feature List
+## Full CRUD Features:
+-Business
+-Reviews for Business
+
+## Session
+- Users can sign-up
+- Users can login
+- Users can logout
+- Users can login as a Demo-User
+
 # Features Breakdown
 ## Business
 *Full CRUD Feature*
