@@ -1,7 +1,7 @@
 # Feature List
 ## Full CRUD Features:
--Business
--Reviews for Business
+- Business
+- Reviews for Business
 
 ## Session
 - Users can sign-up
