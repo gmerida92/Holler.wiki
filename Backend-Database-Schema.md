@@ -1,5 +1,7 @@
+![Holler - Yelp Clone](https://user-images.githubusercontent.com/66697456/207779339-31231559-3e0c-4e0e-ae4a-75fe6aec2798.png)
+
 ### User
-|column name    | data type          | constraints  |
+|column name  | data type          | constraints  |
 | ------------- |:-------------:| -----:|
 | id    | int | primary key, auto increment|
 | first_name | varchar(50) | not null |
