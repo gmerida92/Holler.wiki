@@ -9,6 +9,7 @@
 - [Feature 6 Images](#Feature6)
 
 <a name="Feature0"/>
+
 ## FEATURE 0: USER AUTHORIZATION
 
 ### All endpoints that require authentication
