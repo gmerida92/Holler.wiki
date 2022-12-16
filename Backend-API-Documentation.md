@@ -267,7 +267,7 @@ Returns the details of a user specified by its id.
 
 <a name="Feature1"/>
 
-## FEATURE 1: Business
+## FEATURE 1: BUSINESS
 
 
 <a name="Feature2"/>
