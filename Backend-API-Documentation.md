@@ -53,7 +53,7 @@ correct role(s) or permission(s).
     ```
 
 
-### Get the Current User
+### Get the Current Session User
 
 Returns the information about the current user that is logged in.
 
@@ -229,7 +229,7 @@ Creates a new user, logs them in as the session user, and returns the session us
 
 ### Get details of a User based on an id
 
-Returns the information about a user. 
+Returns the details of a user specified by its id. 
 
 - Require Authentication: False
 - Request
@@ -258,7 +258,7 @@ Returns the information about a user.
 
     ```json
     {
-        "message: "User couldn't be found",
+        "message": "User couldn't be found",
         "statusCode": 404
     }
     ```
