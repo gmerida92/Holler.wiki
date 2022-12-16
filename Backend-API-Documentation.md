@@ -266,6 +266,10 @@ Returns the details of a user specified by its id.
 
 
 <a name="Feature1"/>
+
+## FEATURE 1: Business
+
+
 <a name="Feature2"/>
 <a name="Feature3"/>
 <a name="Feature4"/>
