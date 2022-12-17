@@ -135,7 +135,7 @@ Logs in a valid user with valid credentials and returns the session user informa
         "message": "Validation error",
         "statusCode": 401,
         "errors": {
-            "credential": "Email or username is required",
+            "credential": "Email is required",
             "password": "Password is required"
         }
     }
