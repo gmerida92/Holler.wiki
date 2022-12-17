@@ -85,7 +85,7 @@ Logs in a valid user with valid credentials and returns the session user informa
 - Request
 
   - Method: POST
-  - URL: /api/users/login
+  - URL: 
   - Headers:
     - Content-Type: application/json
   - Body:
