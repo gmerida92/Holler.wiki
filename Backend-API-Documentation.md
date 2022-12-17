@@ -516,15 +516,17 @@ Deletes an existing business.
 
 <a name="Feature2"/>
 
-## FEATURE 2: REVIEWS FEATURE
+## FEATURE 2: REVIEWS
 
-### Get all Comments of the Current User
-### Get all Comments by a Businesses id
-### Create a Comment for a Business based on the Businesses id
-### Edit a Comment
-### Delete a Comment
+### Get all Reviews of the Current User
+### Get all Reviews by a Businesses id
+### Create a Review for a Business based on the Businesses id
+### Edit a Review
+### Delete a Review
 
 <a name="Feature3"/>
 <a name="Feature4"/>
 <a name="Feature5"/>
 <a name="Feature6"/>
+
+## FEATURE 6: IMAGES
