@@ -189,23 +189,6 @@ Creates a new user, logs them in as the session user, and returns the session us
     }
     ```
 
-- Error response: User already exists with the specified profile name
-
-  - Status Code: 403
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-        "message": "User already exists",
-        "statusCode": 403,
-        "errors": {
-            "username": "User with that username already exists"
-        }
-    }
-    ```
-
 - Error response: Body validation errors
 
   - Status Code: 400
