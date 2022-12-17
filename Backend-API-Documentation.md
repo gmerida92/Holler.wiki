@@ -409,7 +409,7 @@ Creates and returns a new business.
     ```
 
 
-### Edit a Post
+### Edit a Business
 
 Updates and returns an existing business.
 
