@@ -247,10 +247,271 @@ Returns the details of a user specified by its id.
     ```
 
 
-
 <a name="Feature1"/>
 
 ## FEATURE 1: BUSINESS
+
+### Get all Businesses
+
+Returns all businesses.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+### Get all Businesses by User id
+
+Returns all the businesses from a user.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
+### Get all Businesses owned by the Current Session User
+
+Returns all the businesses created by the current user.
+
+- Require Authentication: true
+- Request
+
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
+### Get details of a Business from an Id
+
+Returns the details of a business specified by its id.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }        
+    ```
+
+- Error response: Couldn't find a business with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Business couldn't be found",
+        "statusCode": 404
+    }
+    ```
+
+
+### Create a Business
+
+Creates and returns a new business.
+
+- Require Authentication: true
+- Request
+
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation error
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Validation Error",
+        "statusCode": 400,
+        "errors": {
+           "caption": "Caption is required",
+           "location": "Location is required"
+        }
+    }
+    ```
+
+
+### Edit a Post
+
+Updates and returns an existing business.
+
+- Require Authentication: true
+- Require proper authorization: Business must belong to the current user
+- Request
+
+  - Method: PUT
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation error
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Validation Error",
+        "statusCode": 400,
+        "errors": {
+            "caption": "Caption is required",
+            "location": "Location is required"
+        }
+    }
+    ```
+
+- Error response: Couldn't find a Business with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Business couldn't be found",
+        "statusCode": 404
+    }
+    ```
+
+
+### Delete a Business
+
+Deletes an existing business.
+
+- Require Authentication: true
+- Require proper authorization: Business must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL:
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Successfully deleted",
+        "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Business with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Business couldn't be found",
+        "statusCode": 404
+    }
+    ```
 
 
 <a name="Feature2"/>
