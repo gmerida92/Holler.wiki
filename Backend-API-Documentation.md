@@ -520,7 +520,7 @@ Deletes an existing business.
 
 ### Get all Comments of the Current User
 ### Get all Comments by a Businesses id
-### Create a Comment for a Post based on the Post's id
+### Create a Comment for a Business based on the Businesses id
 ### Edit a Comment
 ### Delete a Comment
 
