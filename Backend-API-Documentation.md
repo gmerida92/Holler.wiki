@@ -515,6 +515,15 @@ Deletes an existing business.
 
 
 <a name="Feature2"/>
+
+## FEATURE 2: REVIEWS FEATURE
+
+### Get all Comments of the Current User
+### Get all Comments by a Businesses id
+### Create a Comment for a Post based on the Post's id
+### Edit a Comment
+### Delete a Comment
+
 <a name="Feature3"/>
 <a name="Feature4"/>
 <a name="Feature5"/>
