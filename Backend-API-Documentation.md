@@ -72,6 +72,12 @@ Returns the information about the current user that is logged in.
 
     ```json
     {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "profile_name": "jsmith",
+        "email": "jsmith@gmail.com"
+        "password"
     }
     ```
 
