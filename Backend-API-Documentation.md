@@ -809,6 +809,8 @@ Create and return a new review for a business specified by id.
   - Body:
 
     ```json
+    {
+    }
     ```
 
 
@@ -936,16 +938,281 @@ Deletes an existing review.
 ## FEATURE 3: BUSINESS ATTRIBUTES
 
 ### Get all Business Attributes by a Businesses id
+
+Returns all the business attributes that belong to a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+ 
+
 ### Create Business Attributes for a Business based on the Businesses id
+
+Create and return new business attributes for a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    
+    }
+    ```
+
+- Successful Response
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
 ### Edit Business Attributes for a Business based on the Businesses id
+
+Update and return existing business attributes.
+
+- Require Authentication: false
+- Require proper authorization: Business Attributes must belong to the business
+
+- Request
+  - Method: PUT
+  - URL:
+  - Headers:
+    -Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a Business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
 
 <a name="Feature4"/>
 
 ## FEATURE 4: BUSINESS HOURS
 
 ### Get all Business Hours by a Businesses id
+
+Returns all the business hours that belong to a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
 ### Create Business Hours for a Business based on the Businesses id
+
+Create and return new business hours for a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    
+    }
+    ```
+
+- Successful Response
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
 ### Edit Business Hours for a Business based on the Businesses id
+
+Update and return existing business hours.
+
+- Require Authentication: false
+- Require proper authorization: Business Hours must belong to the business
+
+- Request
+  - Method: PUT
+  - URL:
+  - Headers:
+    -Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a Business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
 
 <a name="Feature5"/>
 
@@ -960,3 +1227,35 @@ Deletes an existing review.
 ## FEATURE 6: IMAGES
 
 ### Delete an Image
+
+Delete an existing image.
+
+- Require Authentication: true
+- Require proper authorization: Image must belong to the current user
+
+- Request
+  - Method: DELETE
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find an image with specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
