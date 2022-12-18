@@ -61,7 +61,7 @@ Returns the information about the current user that is logged in.
 
 - Request
   - Method: GET
-  - URL: 
+  - URL: /api/users/mysession
   - Body: none
 
 - Successful Response
@@ -75,8 +75,8 @@ Returns the information about the current user that is logged in.
         "id": 1,
         "first_name": "John",
         "last_name": "Smith",
-        "profile_name": "jsmith",
-        "email": "jsmith@gmail.com"
+        "profile_name": "John S.",
+        "email": "john.smith@gmail.com"
         "password": "secret password"
         "profile_image": "url"
     }
@@ -91,7 +91,7 @@ Logs in a valid user with valid credentials and returns the session user informa
 
 - Request
   - Method: POST
-  - URL: 
+  - URL: /api/users/login
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -111,6 +111,13 @@ Logs in a valid user with valid credentials and returns the session user informa
 
     ```json
     {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "profile_name": "John S.",
+        "email": "john.smith@gmail.com"
+        "password": "secret password"
+        "profile_image": "url"
     }
     ```
 
@@ -153,13 +160,17 @@ Creates a new user, logs them in as the session user, and returns the session us
 
 - Request
   - Method: POST
-  - URL:
+  - URL: /api/signup
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@gmail.com",
+        "password": "secret password"
     }
     ```
 
@@ -171,6 +182,13 @@ Creates a new user, logs them in as the session user, and returns the session us
 
     ```json
     {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "profile_name": "John S.",
+        "email": "john.smith@gmail.com"
+        "password": "secret password"
+        "profile_image": "url"
     }
     ```
 
@@ -205,6 +223,7 @@ Creates a new user, logs them in as the session user, and returns the session us
             "username": "Username is required",
             "first_name": "First Name is required",
             "last_name": "Last Name is required"
+            "password": "Password is required"
         }
     }
     ```
