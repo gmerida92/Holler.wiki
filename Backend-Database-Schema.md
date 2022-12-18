@@ -1,4 +1,4 @@
-![Holler - Yelp Clone](https://user-images.githubusercontent.com/66697456/208325031-c35317aa-182f-4e7a-82d0-5f7e62ba59bb.png)
+![Holler - Yelp Clone](https://user-images.githubusercontent.com/66697456/208325132-78749c38-f9ce-4e7a-a5af-f844ce6e93c6.png)
 
 
 
