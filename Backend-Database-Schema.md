@@ -1,4 +1,4 @@
-![Holler - Yelp Clone](https://user-images.githubusercontent.com/66697456/208278586-7d40323f-b00a-4cad-9875-b79e65713f4b.png)
+![Holler - Yelp Clone](https://user-images.githubusercontent.com/66697456/208278606-0dae6701-3f63-42d6-9fe3-aa8479d1bcb2.png)
 
 ### User
 |column name  | data type          | constraints  |
