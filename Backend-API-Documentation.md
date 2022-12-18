@@ -1219,8 +1219,141 @@ Update and return existing business hours.
 ## FEATURE 4: BUSINESS CATEGORIES
 
 ### Get all Business Categories by a Businesses id
+
+Returns all the business categories that belong to a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
 ### Create Business Categories
+
+Create and return new business categories for a business specified by id.
+
+- Require Authentication: false
+
+- Request
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    
+    }
+    ```
+
+- Successful Response
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
 ### Edit Business Categories
+
+Update and return existing business categories.
+
+- Require Authentication: false
+- Require proper authorization: Business Categories must belong to the business
+
+- Request
+  - Method: PUT
+  - URL:
+  - Headers:
+    -Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a Business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
 
 <a name="Feature6"/>
 
