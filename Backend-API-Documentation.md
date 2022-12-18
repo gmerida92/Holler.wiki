@@ -77,7 +77,8 @@ Returns the information about the current user that is logged in.
         "last_name": "Smith",
         "profile_name": "jsmith",
         "email": "jsmith@gmail.com"
-        "password"
+        "password": "secret password"
+        "profile_image": "url"
     }
     ```
 
