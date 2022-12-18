@@ -246,7 +246,7 @@ Returns the details of a user specified by its id.
     }
     ```
 
-### Add Image an Image to a User based on the User's id
+### Add an Image to a User based on the User's id
 ### Edit a User
 ### Delete a User
 
