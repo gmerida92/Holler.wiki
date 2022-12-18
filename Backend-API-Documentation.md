@@ -17,8 +17,8 @@
 All endpoints that require a current user to be logged in.
 
 - Request: endpoints that require authentication
+
 - Error Response: Require authentication
-  
   - Status Code: 401
   - Headers:
     - Content-Type: application/json
@@ -38,8 +38,8 @@ All endpoints that require authentication and the current user does not have the
 correct role(s) or permission(s).
 
 - Request: endpoints that require proper authorization
+
 - Error Response: Require proper authorization
-  
   - Status Code: 403
   - Headers:
     - Content-Type: application/json
@@ -58,14 +58,13 @@ correct role(s) or permission(s).
 Returns the information about the current user that is logged in.
 
 - Require Authentication: true
-- Request
 
+- Request
   - Method: GET
   - URL: 
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -82,8 +81,8 @@ Returns the information about the current user that is logged in.
 Logs in a valid user with valid credentials and returns the session user information.
 
 - Require Authentication: false
-- Request
 
+- Request
   - Method: POST
   - URL: 
   - Headers:
@@ -98,7 +97,6 @@ Logs in a valid user with valid credentials and returns the session user informa
     ```
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -110,7 +108,6 @@ Logs in a valid user with valid credentials and returns the session user informa
     ```
 
 - Error Response: Invalid credentials
-
   - Status Code: 401
   - Headers:
     - Content-Type: application/json
@@ -124,7 +121,6 @@ Logs in a valid user with valid credentials and returns the session user informa
     ```
 
 - Error response: Body validation errors
-
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -147,8 +143,8 @@ Logs in a valid user with valid credentials and returns the session user informa
 Creates a new user, logs them in as the session user, and returns the session user's information.
 
 - Require Authentication: false
-- Request
 
+- Request
   - Method: POST
   - URL:
   - Headers:
@@ -161,7 +157,6 @@ Creates a new user, logs them in as the session user, and returns the session us
     ```
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -173,7 +168,6 @@ Creates a new user, logs them in as the session user, and returns the session us
     ```
 
 - Error response: User already exists with the specified email
-
   - Status Code: 403
   - Headers:
     - Content-Type: application/json
@@ -190,7 +184,6 @@ Creates a new user, logs them in as the session user, and returns the session us
     ```
 
 - Error response: Body validation errors
-
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -215,14 +208,13 @@ Creates a new user, logs them in as the session user, and returns the session us
 Returns the details of a user specified by its id. 
 
 - Require Authentication: False
-- Request
 
+- Request
   - Method: GET
   - URL: 
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -233,7 +225,6 @@ Returns the details of a user specified by its id.
     }
     ```
 - Error response: Couldn't find a User with the specified id
-  
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -247,7 +238,70 @@ Returns the details of a user specified by its id.
     ```
 
 ### Add an Image to a User based on the User's id
+
+Create and return new image for a user specified by id.
+
+- Require Authentication: true
+- Require proper authorization: User must belong to the current user
+
+- Request
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+  ```json
+  {
+  }
+  ```
+
+- Error response: Couldn't find a User with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    {
+    }
+    ```
+
 ### Edit a User
+
+Updates and returns an existing user.
+
+- Require Authentications: true
+- Require proper authorization: User must belong to the current user
+
+- Request
+  - Method: PUT
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+
 ### Delete a User
 
 
