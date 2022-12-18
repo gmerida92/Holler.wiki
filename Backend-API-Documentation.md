@@ -360,7 +360,7 @@ Returns the details of a business specified by its id.
     ```
 
 
-### Create a Business
+### Create a Business based on the businesses id
 
 Creates and returns a new business.
 
@@ -405,6 +405,52 @@ Creates and returns a new business.
            "caption": "Caption is required",
            "location": "Location is required"
         }
+    }
+    ```
+
+
+### Add an Image to a Business based on the Businesses id
+
+Create and return new image for a business specified by id.
+
+- Require Authentication: true
+- Require proper authorization: Business must belong to the current user
+- Request
+
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a Business with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Post couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -522,6 +568,7 @@ Deletes an existing business.
 ### Get all Reviews by the User id
 ### Get all Reviews by a Businesses id
 ### Create a Review for a Business based on the Businesses id
+### Add an Image to a Review based on the Reviews id
 ### Edit a Review
 ### Delete a Review
 
