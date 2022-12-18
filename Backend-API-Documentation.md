@@ -224,6 +224,7 @@ Returns the details of a user specified by its id.
     {
     }
     ```
+
 - Error response: Couldn't find a User with the specified id
   - Status Code: 404
   - Headers:
@@ -236,6 +237,7 @@ Returns the details of a user specified by its id.
         "statusCode": 404
     }
     ```
+
 
 ### Add an Image to a User based on the User's id
 
@@ -278,6 +280,7 @@ Create and return new image for a user specified by id.
     }
     ```
 
+
 ### Edit a User
 
 Updates and returns an existing user.
@@ -301,6 +304,28 @@ Updates and returns an existing user.
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    ```
+
+- Error response: Couldn't find a user with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    ```
 
 
 ### Delete a User
@@ -397,6 +422,17 @@ Returns all the businesses from a user.
 
 - Successful Response
   - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a user with the specified id
+  - Status Code: 404
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -520,7 +556,7 @@ Create and return new image for a business specified by id.
     }
     ```
 
-- Error response: Couldn't find a Business with the specified id
+- Error response: Couldn't find a business with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -727,10 +763,173 @@ Returns all the reviews specified by a business id.
     }
     ```
 
+
 ### Create a Review for a Business based on the Businesses id
+
+Create and return a new review for a business specified by id.
+
+-Require Authentication: true
+
+- Request
+  - Method: POST
+  - URL:
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Body validation errors
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    ```
+
+
 ### Add an Image to a Review based on the Reviews id
+
+Create and return a new image for a review specified by id
+
+- Require Authentication: true
+- Require proper authorization: Review must belong to the current user
+
+- Request
+  - Method: POST
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    ```
+
+
 ### Edit a Review
+
+Updates and returns an existing review.
+
+- Require Authentication: true
+- Require proper authorization: Review must belong to the current user
+
+- Request
+  - Method: PUT
+  - URL:
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error response: Body validation error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+
 ### Delete a Review
+
+Deletes an existing review.
+
+- Require Authentication: true
+- Require proper authorization: Review must belong to the current user
+
+- Request
+  - Method: DELETE
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+    }
+    ```
 
 <a name="Feature3"/>
 
