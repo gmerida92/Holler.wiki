@@ -278,11 +278,12 @@ Returns all businesses.
     }
     ```
 
-### Get all Businesses by User id
 
-Returns all the businesses from a user.
+### Get all Businesses owned by the Current Session User
 
-- Require Authentication: false
+Returns all the businesses created by the current user.
+
+- Require Authentication: true
 - Request
 
   - Method: GET
@@ -302,11 +303,11 @@ Returns all the businesses from a user.
     ```
 
 
-### Get all Businesses owned by the Current Session User
+### Get all Businesses by User id
 
-Returns all the businesses created by the current user.
+Returns all the businesses from a user.
 
-- Require Authentication: true
+- Require Authentication: false
 - Request
 
   - Method: GET
