@@ -18,7 +18,6 @@ All endpoints that require a current user to be logged in.
 
 - Request: endpoints that require authentication
 
-
 - Error Response: Require authentication
   - Status Code: 401
   - Headers:
@@ -303,7 +302,36 @@ Updates and returns an existing user.
   - Headers:
     - Content-Type: application/json
 
+
 ### Delete a User
+
+Deletes an existing user.
+
+- Require Authentication: true
+- Require proper authorization: User must belong to the current user
+
+- Request
+  - Method: DELETE
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    ```
+
+- Error response: Couldn't find a user with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    ```
 
 
 <a name="Feature1"/>
@@ -315,14 +343,13 @@ Updates and returns an existing user.
 Returns all businesses.
 
 - Require Authentication: false
-- Request
 
+- Request
   - Method: GET
   - URL:
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -339,14 +366,13 @@ Returns all businesses.
 Returns all the businesses created by the current user.
 
 - Require Authentication: true
-- Request
 
+- Request
   - Method: GET
   - URL:
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -363,14 +389,13 @@ Returns all the businesses created by the current user.
 Returns all the businesses from a user.
 
 - Require Authentication: false
-- Request
 
+- Request
   - Method: GET
   - URL:
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -387,14 +412,13 @@ Returns all the businesses from a user.
 Returns the details of a business specified by its id.
 
 - Require Authentication: false
-- Request
 
+- Request
   - Method: GET
   - URL:
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -406,7 +430,6 @@ Returns the details of a business specified by its id.
     ```
 
 - Error response: Couldn't find a business with the specified id
-
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -425,8 +448,8 @@ Returns the details of a business specified by its id.
 Creates and returns a new business.
 
 - Require Authentication: true
-- Request
 
+- Request
   - Method: POST
   - URL:
   - Headers:
@@ -439,7 +462,6 @@ Creates and returns a new business.
     ```
 
 - Successful Response
-
   - Status Code: 201
   - Headers:
     - Content-Type: application/json
@@ -451,7 +473,6 @@ Creates and returns a new business.
     ```
 
 - Error Response: Body validation error
-
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -475,8 +496,8 @@ Create and return new image for a business specified by id.
 
 - Require Authentication: true
 - Require proper authorization: Business must belong to the current user
-- Request
 
+- Request
   - Method: POST
   - URL:
   - Headers:
@@ -489,7 +510,6 @@ Create and return new image for a business specified by id.
     ```
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -501,7 +521,6 @@ Create and return new image for a business specified by id.
     ```
 
 - Error response: Couldn't find a Business with the specified id
-
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -521,8 +540,8 @@ Updates and returns an existing business.
 
 - Require Authentication: true
 - Require proper authorization: Business must belong to the current user
-- Request
 
+- Request
   - Method: PUT
   - URL:
   - Headers:
@@ -535,7 +554,6 @@ Updates and returns an existing business.
     ```
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -547,7 +565,6 @@ Updates and returns an existing business.
     ```
 
 - Error Response: Body validation error
-
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -565,7 +582,6 @@ Updates and returns an existing business.
     ```
 
 - Error response: Couldn't find a Business with the specified id
-
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -585,14 +601,13 @@ Deletes an existing business.
 
 - Require Authentication: true
 - Require proper authorization: Business must belong to the current user
-- Request
 
+- Request
   - Method: DELETE
   - URL:
   - Body: none
 
 - Successful Response
-
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
@@ -606,7 +621,6 @@ Deletes an existing business.
     ```
 
 - Error response: Couldn't find a Business with the specified id
-
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -625,8 +639,94 @@ Deletes an existing business.
 ## FEATURE 2: REVIEWS
 
 ### Get all Reviews by the Current User
+
+Returns all the reviews created by the current user.
+
+- Require Authentication: true
+
+- Request
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    {
+    }
+    ```
+
 ### Get all Reviews by the User id
+
+Returns all the reviews specified by a user id.
+
+- Require Authentication: false
+
+- Request
+  - Method: GET
+  - URL:
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find user with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+
 ### Get all Reviews by a Businesses id
+
+Returns all the reviews specified by a business id.
+
+- Require Authentication: false
+
+- Request
+  - Method: GET
+  - URL
+  - Body: none
+
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error response: Couldn't find business with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
 ### Create a Review for a Business based on the Businesses id
 ### Add an Image to a Review based on the Reviews id
 ### Edit a Review
