@@ -519,6 +519,7 @@ Deletes an existing business.
 ## FEATURE 2: REVIEWS
 
 ### Get all Reviews by the Current User
+### Get all Reviews by the User id
 ### Get all Reviews by a Businesses id
 ### Create a Review for a Business based on the Businesses id
 ### Edit a Review
