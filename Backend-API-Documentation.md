@@ -518,15 +518,38 @@ Deletes an existing business.
 
 ## FEATURE 2: REVIEWS
 
-### Get all Reviews of the Current User
+### Get all Reviews by the Current User
 ### Get all Reviews by a Businesses id
 ### Create a Review for a Business based on the Businesses id
 ### Edit a Review
 ### Delete a Review
 
 <a name="Feature3"/>
+
+## FEATURE 3: BUSINESS ATTRIBUTES
+
+### Get all Business Attributes by a Businesses id
+### Create Business Attributes for a Business based on the Businesses id
+### Edit Business Attributes for a Business based on the Businesses id
+
 <a name="Feature4"/>
+
+## FEATURE 4: BUSINESS HOURS
+
+### Get all Business Hours by a Businesses id
+### Create Business Hours for a Business based on the Businesses id
+### Edit Business Hours for a Business based on the Businesses id
+
 <a name="Feature5"/>
+
+## FEATURE 4: BUSINESS CATEGORIES
+
+### Get all Business Categories by a Businesses id
+### Create Business Categories
+### Edit Business Categories
+
 <a name="Feature6"/>
 
 ## FEATURE 6: IMAGES
+
+### Delete an Image
