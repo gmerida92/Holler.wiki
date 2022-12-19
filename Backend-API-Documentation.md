@@ -434,7 +434,14 @@ Returns all businesses.
                     "last_name": "Smith",
                     "profile_name": "John S.",
                     "profile_image": "url"
-                }
+                },
+                "Images": [
+                    {
+                        "id": 1,
+                        "business_id": 1,
+                        "image_url": "url"
+                    },
+                ]
             },
         ]
     }
