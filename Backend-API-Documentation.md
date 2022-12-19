@@ -134,7 +134,7 @@ Logs in a valid user with valid credentials and returns the session user informa
     }
     ```
 
-- Error response: Body validation errors
+- Error Response: Body validation errors
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -192,7 +192,7 @@ Creates a new user, logs them in as the session user, and returns the session us
     }
     ```
 
-- Error response: User already exists with the specified email
+- Error Response: User already exists with the specified email
   - Status Code: 403
   - Headers:
     - Content-Type: application/json
@@ -208,7 +208,7 @@ Creates a new user, logs them in as the session user, and returns the session us
     }
     ```
 
-- Error response: Body validation errors
+- Error Response: Body validation errors
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
@@ -220,7 +220,6 @@ Creates a new user, logs them in as the session user, and returns the session us
         "statusCode": 400,
         "errors": {
             "email": "Invalid email",
-            "username": "Username is required",
             "first_name": "First Name is required",
             "last_name": "Last Name is required"
             "password": "Password is required"
@@ -233,11 +232,11 @@ Creates a new user, logs them in as the session user, and returns the session us
 
 Returns the details of a user specified by its id. 
 
-- Require Authentication: False
+- Require Authentication: false
 
 - Request
   - Method: GET
-  - URL: 
+  - URL: /api/users/:id
   - Body: none
 
 - Successful Response
@@ -248,10 +247,20 @@ Returns the details of a user specified by its id.
 
     ```json
     {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "profile_name": "John S.",
+        "biography": "I am really cool",
+        "location": "Los Angeles, CA",
+        "review_count": 0,
+        "profile_image": "url",
+        "created_up": "2021-11-19 20:39:36",
+        "updated_up": "2021-11-19 20:39:36"
     }
     ```
 
-- Error response: Couldn't find a User with the specified id
+- Error Response: Couldn't find a User with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -265,48 +274,6 @@ Returns the details of a user specified by its id.
     ```
 
 
-### Add an Image to a User based on the User's id
-
-Create and return new image for a user specified by id.
-
-- Require Authentication: true
-- Require proper authorization: User must belong to the current user
-
-- Request
-  - Method: POST
-  - URL:
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-    }
-    ```
-
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-  ```json
-  {
-  }
-  ```
-
-- Error response: Couldn't find a User with the specified id
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-    
-    ```json
-    {
-    }
-    ```
-
-
 ### Edit a User
 
 Updates and returns an existing user.
@@ -316,13 +283,18 @@ Updates and returns an existing user.
 
 - Request
   - Method: PUT
-  - URL:
+  - URL: /api/users/:userid
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
+        "first_name": "John",
+        "last_name": "Smith",
+        "biography": "I am really cool",
+        "location": "Los Angeles, CA",
+        "profile_image": "url",
     }
     ```
 
@@ -334,23 +306,49 @@ Updates and returns an existing user.
 
     ```json
     {
+        "first_name": "John",
+        "last_name": "Smith",
+        "profile_name": "John S.",
+        "biography": "I am really cool",
+        "location": "Los Angeles, CA",
+        "review_count": 0,
+        "profile_image": "url",
+        "created_up": "2021-11-19 20:39:36",
+        "updated_up": "2021-11-19 20:39:36"
     }
     ```
 
-- Error response: Body validation error
+- Error Response: Body validation error
   - Status Code: 400
   - Headers:
     - Content-Type: application/json
   - Body:
+
     ```json
+    {
+        "message": "Validation Error",
+        "statusCode": 400,
+        "errors": {
+            "first_name": "First Name is required",
+            "last_name": "Last Name is required",
+            "biography": "Biography is required",
+            "location": "Location is required",
+            "profile_image": "Profile Image is required"
+        }
+    }  
     ```
 
-- Error response: Couldn't find a user with the specified id
+- Error Response: Couldn't find a user with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
   - Body:
+
     ```json
+    {
+        "message": "User couldn't be found",
+        "statusCode": 404
+    }    
     ```
 
 
@@ -363,7 +361,7 @@ Deletes an existing user.
 
 - Request
   - Method: DELETE
-  - URL:
+  - URL: /api/users/:id
   - Body: none
 
 - Successful Response
@@ -373,15 +371,23 @@ Deletes an existing user.
   - Body:
     
     ```json
+    {
+        "message": "Successfully deleted",
+        "statusCode": 200
+    }
     ```
 
-- Error response: Couldn't find a user with the specified id
+- Error Response: Couldn't find a user with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
   - Body:
 
-    ```json
+    ```json  
+    {
+        "message": "User couldn't be found",
+        "statusCode": 404
+    }
     ```
 
 
