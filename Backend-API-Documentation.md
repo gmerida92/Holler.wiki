@@ -403,7 +403,7 @@ Returns all businesses.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/businesses
   - Body: none
 
 - Successful Response
@@ -414,6 +414,18 @@ Returns all businesses.
 
     ```json
     {
+        "Businesses": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "name": "Starbucks",
+                "address": "2355 E Colorado Blvd",
+                "city": "Pasadena",
+                "state": "California",
+                "postal_code": 91107,
+                "is_open": true,
+            },
+        ]
     }
     ```
 
