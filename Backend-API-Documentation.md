@@ -424,6 +424,17 @@ Returns all businesses.
                 "state": "California",
                 "postal_code": 91107,
                 "is_open": true,
+                "latitude": 34.147630,
+                "longitude": -118.101799
+                "stars": 4.00,
+                "review_count": 25,
+                "Owner": {
+                    "id": 1,
+                    "first_name": "John",
+                    "last_name": "Smith",
+                    "profile_name": "John S.",
+                    "profile_image": "url"
+                }
             },
         ]
     }
