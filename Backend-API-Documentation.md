@@ -338,7 +338,7 @@ Updates and returns an existing user.
     }  
     ```
 
-- Error Response: Couldn't find a user with the specified id
+- Error Response: Couldn't find a User with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -377,7 +377,7 @@ Deletes an existing user.
     }
     ```
 
-- Error Response: Couldn't find a user with the specified id
+- Error Response: Couldn't find a User with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -428,13 +428,6 @@ Returns all businesses.
                 "longitude": -118.101799
                 "stars": 4.00,
                 "review_count": 25,
-                "Owner": {
-                    "id": 1,
-                    "first_name": "John",
-                    "last_name": "Smith",
-                    "profile_name": "John S.",
-                    "profile_image": "url"
-                },
                 "Images": [
                     {
                         "id": 1,
@@ -456,7 +449,7 @@ Returns all the businesses created by the current user.
 
 - Request
   - Method: GET
-  - URL:
+  - URL:/api/users/mysession/businesses
   - Body: none
 
 - Successful Response
@@ -467,6 +460,29 @@ Returns all the businesses created by the current user.
 
     ```json
     {
+        "Businesses": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "name": "Starbucks",
+                "address": "2355 E Colorado Blvd",
+                "city": "Pasadena",
+                "state": "California",
+                "postal_code": 91107,
+                "is_open": true,
+                "latitude": 34.147630,
+                "longitude": -118.101799
+                "stars": 4.00,
+                "review_count": 25,
+                "Images": [
+                    {
+                        "id": 1,
+                        "business_id": 1,
+                        "image_url": "url"
+                    },
+                ]
+            },
+        ]
     }
     ```
 
@@ -479,7 +495,7 @@ Returns all the businesses from a user.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/users/:userid/businesses
   - Body: none
 
 - Successful Response
@@ -490,10 +506,40 @@ Returns all the businesses from a user.
 
     ```json
     {
+        "Businesses": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "name": "Starbucks",
+                "address": "2355 E Colorado Blvd",
+                "city": "Pasadena",
+                "state": "California",
+                "postal_code": 91107,
+                "is_open": true,
+                "latitude": 34.147630,
+                "longitude": -118.101799
+                "stars": 4.00,
+                "review_count": 25,
+                "Owner": {
+                    "id": 1,
+                    "first_name": "John",
+                    "last_name": "Smith",
+                    "profile_name": "John S.",
+                    "profile_image": "url"
+                },
+                "Images": [
+                    {
+                        "id": 1,
+                        "business_id": 1,
+                        "image_url": "url"
+                    },
+                ]
+            },
+        ]
     }
     ```
 
-- Error response: Couldn't find a user with the specified id
+- Error response: Couldn't find a User with the specified id
   - Status Code: 404
   - Headers:
     - Content-Type: application/json
@@ -501,6 +547,8 @@ Returns all the businesses from a user.
 
     ```json
     {
+        "message": "User couldn't be found",
+        "statusCode": 404
     }
     ```
 
