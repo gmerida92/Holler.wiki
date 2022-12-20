@@ -76,8 +76,8 @@ Returns the information about the current user that is logged in.
         "first_name": "John",
         "last_name": "Smith",
         "profile_name": "John S.",
-        "email": "john.smith@gmail.com"
-        "password": "secret password"
+        "email": "john.smith@gmail.com",
+        "password": "secret password",
         "profile_image": "url"
     }
     ```
@@ -115,8 +115,8 @@ Logs in a valid user with valid credentials and returns the session user informa
         "first_name": "John",
         "last_name": "Smith",
         "profile_name": "John S.",
-        "email": "john.smith@gmail.com"
-        "password": "secret password"
+        "email": "john.smith@gmail.com",
+        "password": "secret password",
         "profile_image": "url"
     }
     ```
@@ -186,8 +186,8 @@ Creates a new user, logs them in as the session user, and returns the session us
         "first_name": "John",
         "last_name": "Smith",
         "profile_name": "John S.",
-        "email": "john.smith@gmail.com"
-        "password": "secret password"
+        "email": "john.smith@gmail.com",
+        "password": "secret password",
         "profile_image": "url"
     }
     ```
@@ -221,7 +221,7 @@ Creates a new user, logs them in as the session user, and returns the session us
         "errors": {
             "email": "Invalid email",
             "first_name": "First Name is required",
-            "last_name": "Last Name is required"
+            "last_name": "Last Name is required",
             "password": "Password is required"
         }
     }
@@ -420,12 +420,19 @@ Returns all businesses.
                 "user_id": 1,
                 "name": "Starbucks",
                 "address": "2355 E Colorado Blvd",
+                "address_2": null,
                 "city": "Pasadena",
                 "state": "California",
                 "postal_code": 91107,
+                "country": "United States of America",
+                "phone": "626-744-2615",
+                "web_address": "starbucks.com",
                 "is_open": true,
                 "latitude": 34.147630,
-                "longitude": -118.101799
+                "longitude": -118.101799,
+                "description": "Best place to get coffee.",
+                "created_up": "2021-11-19 20:39:36",
+                "updated_up": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Images": [
@@ -466,12 +473,19 @@ Returns all the businesses created by the current user.
                 "user_id": 1,
                 "name": "Starbucks",
                 "address": "2355 E Colorado Blvd",
+                "address_2": null,
                 "city": "Pasadena",
                 "state": "California",
                 "postal_code": 91107,
+                "country": "United States of America",
+                "phone": "626-744-2615",
+                "web_address": "starbucks.com",
                 "is_open": true,
                 "latitude": 34.147630,
-                "longitude": -118.101799
+                "longitude": -118.101799,
+                "description": "Best place to get coffee.",
+                "created_up": "2021-11-19 20:39:36",
+                "updated_up": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Images": [
@@ -512,12 +526,19 @@ Returns all the businesses from a user.
                 "user_id": 1,
                 "name": "Starbucks",
                 "address": "2355 E Colorado Blvd",
+                "address_2": null,
                 "city": "Pasadena",
                 "state": "California",
                 "postal_code": 91107,
+                "country": "United States of America",
+                "phone": "626-744-2615",
+                "web_address": "starbucks.com",
                 "is_open": true,
                 "latitude": 34.147630,
-                "longitude": -118.101799
+                "longitude": -118.101799,
+                "description": "Best place to get coffee.",
+                "created_up": "2021-11-19 20:39:36",
+                "updated_up": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Owner": {
@@ -561,7 +582,7 @@ Returns the details of a business specified by its id.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/businesses/:businessid
   - Body: none
 
 - Successful Response
@@ -572,7 +593,40 @@ Returns the details of a business specified by its id.
 
     ```json
     {
-    }        
+        "id": 1,
+        "user_id": 1,
+        "name": "Starbucks",
+        "address": "2355 E Colorado Blvd",
+        "address_2": null,
+        "city": "Pasadena",
+        "state": "California",
+        "postal_code": 91107,
+        "country": "United States of America",
+        "phone": "626-744-2615",
+        "web_address": "starbucks.com",
+        "is_open": true,
+        "latitude": 34.147630,
+        "longitude": -118.101799,
+        "description": "Best place to get coffee.",
+        "created_up": "2021-11-19 20:39:36",
+        "updated_up": "2021-11-19 20:39:36",
+        "stars": 4.00,
+        "review_count": 25,
+        "Owner": {
+            "id": 1,
+            "first_name": "John",
+            "last_name": "Smith",
+            "profile_name": "John S.",
+            "profile_image": "url"
+        },
+        "Images": [
+            {
+                "id": 1,
+                "business_id": 1,
+                "image_url": "url"
+            },
+        ]
+    }   
     ```
 
 - Error response: Couldn't find a business with the specified id
@@ -597,13 +651,26 @@ Creates and returns a new business.
 
 - Request
   - Method: POST
-  - URL:
+  - URL: /api/businesses/:businessid
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
+        "name": "Starbucks",
+        "address": "7040 Sepulveda Blvd",
+        "address_2": null,
+        "city": "Van Nuys",
+        "state": "California",
+        "postal_code": 91405,
+        "country": "United States of America",
+        "phone": "818-524-1080",
+        "web_address": "starbucks.com",
+        "is_open": true,
+        "latitude": 34.198531,
+        "longitude": -118.465363,
+        "description": "Better place for coffee"
     }
     ```
 
@@ -615,6 +682,23 @@ Creates and returns a new business.
 
     ```json
     {
+        "id": 1,
+        "user_id": 1,
+        "name": "Starbucks",
+        "address": "7040 Sepulveda Blvd",
+        "address_2": null,
+        "city": "Van Nuys",
+        "state": "California",
+        "postal_code": 91405,
+        "country": "United States of America",
+        "phone": "818-524-1080",
+        "web_address": "starbucks.com",
+        "is_open": true,
+        "latitude": 34.198531,
+        "longitude": -118.465363,
+        "description": "Better place for coffee",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -629,8 +713,17 @@ Creates and returns a new business.
         "message": "Validation Error",
         "statusCode": 400,
         "errors": {
-           "caption": "Caption is required",
-           "location": "Location is required"
+            "name": "Name is required",
+            "address": "Address is required",
+            "city": "City is required",
+            "state": "State is required",
+            "postal_code": "Postal code is required",
+            "country": "Country is required",
+            "phone": "Phone number is required",
+            "is_open": "Open status is required",
+            "latitude": "Latitude is not valid",
+            "longitude": "Longitude is not valid",
+            "description": "Description is required"
         }
     }
     ```
@@ -645,13 +738,17 @@ Create and return new image for a business specified by id.
 
 - Request
   - Method: POST
-  - URL:
+  - URL: /api/businesses/businessid/images
   - Headers:
     - Content-Type: application/json
   - Body:
     
     ```json
     {
+        "image_url": "url",
+        "caption": "The food.",
+        "label": "Food",
+        "type": "Business"
     }
     ```
 
@@ -663,6 +760,14 @@ Create and return new image for a business specified by id.
 
     ```json
     {
+        "id": 1,
+        "user_id": 1,
+        "business_id": 1,
+        "review_id": null,
+        "image_url": "url",
+        "caption": "The food.",
+        "label": "Food",
+        "type": "Business"
     }
     ```
 
@@ -674,7 +779,7 @@ Create and return new image for a business specified by id.
 
     ```json
     {
-        "message": "Post couldn't be found",
+        "message": "Business couldn't be found",
         "statusCode": 404
     }
     ```
@@ -696,6 +801,19 @@ Updates and returns an existing business.
 
     ```json
     {
+        "name": "Starbucks",
+        "address": "7040 Sepulveda Blvd",
+        "address_2": null,
+        "city": "Van Nuys",
+        "state": "California",
+        "postal_code": 91405,
+        "country": "United States of America",
+        "phone": "818-524-1080",
+        "web_address": "starbucks.com",
+        "is_open": true,
+        "latitude": 34.198531,
+        "longitude": -118.465363,
+        "description": "Better place for coffee"
     }
     ```
 
@@ -707,6 +825,23 @@ Updates and returns an existing business.
 
     ```json
     {
+        "id": 1,
+        "user_id": 1,
+        "name": "Starbucks",
+        "address": "7040 Sepulveda Blvd",
+        "address_2": null,
+        "city": "Van Nuys",
+        "state": "California",
+        "postal_code": 91405,
+        "country": "United States of America",
+        "phone": "818-524-1080",
+        "web_address": "starbucks.com",
+        "is_open": true,
+        "latitude": 34.198531,
+        "longitude": -118.465363,
+        "description": "Better place for coffee",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -721,8 +856,17 @@ Updates and returns an existing business.
         "message": "Validation Error",
         "statusCode": 400,
         "errors": {
-            "caption": "Caption is required",
-            "location": "Location is required"
+            "name": "Name is required",
+            "address": "Address is required",
+            "city": "City is required",
+            "state": "State is required",
+            "postal_code": "Postal code is required",
+            "country": "Country is required",
+            "phone": "Phone number is required",
+            "is_open": "Open status is required",
+            "latitude": "Latitude is not valid",
+            "longitude": "Longitude is not valid",
+            "description": "Description is required"
         }
     }
     ```
