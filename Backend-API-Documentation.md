@@ -738,7 +738,7 @@ Create and return new image for a business specified by id.
 
 - Request
   - Method: POST
-  - URL: /api/businesses/businessid/images
+  - URL: /api/businesses/:businessid/images
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -794,7 +794,7 @@ Updates and returns an existing business.
 
 - Request
   - Method: PUT
-  - URL:
+  - URL: /api/businesses/:businessid
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -894,7 +894,7 @@ Deletes an existing business.
 
 - Request
   - Method: DELETE
-  - URL:
+  - URL: /api/businesses/:businessid
   - Body: none
 
 - Successful Response
@@ -936,7 +936,7 @@ Returns all the reviews created by the current user.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/users/mysession/reviews
   - Body: none
 
 - Successful Response
@@ -947,7 +947,46 @@ Returns all the reviews created by the current user.
     
     ```json
     {
-    }
+        "Reviews": [
+            {
+                "id": 1,
+                "business_id": 1
+                "user_id": 1,
+                "stars": 3,
+                "review": "This place rocks. Amazing service",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
+                "Owner": {
+                    "id": 1,
+                    "first_name": "John",
+                    "last_name": "Smith",
+                    "profile_name": "John S.",
+                    "profile_image": "url",
+                    "review_count": 1,
+                    "created_at": "2021-11-19 20:39:36",
+                },
+                "Business": {
+                    "id": 1,
+                    "user_id": 1,
+                    "name": "Starbucks",
+                    "address":,
+                    "city":,
+                    "postal_code":,
+                },
+                "Images": [
+                    {
+                        "id": 1,
+                        "user_id": 1,
+                        "business_id: 1,
+                        "review_id": 1,
+                        "caption": "The Food.",
+                        "label": "Food",
+                        "type": "Review"
+                    },
+                ]
+            },   
+        ]
+    }   
     ```
 
 ### Get all Reviews by the User id
@@ -958,7 +997,7 @@ Returns all the reviews specified by a user id.
 
 - Request
   - Method: GET
-  - URL:
+  - URL:/api/users/:userid/reviews
   - Body: none
 
 - Successful Response
@@ -992,7 +1031,7 @@ Returns all the reviews specified by a business id.
 
 - Request
   - Method: GET
-  - URL
+  - URL: /api/businesses/:businessid/reviews
   - Body: none
 
 - Successful Response
@@ -1018,6 +1057,42 @@ Returns all the reviews specified by a business id.
     ```
 
 
+### Get details of a Review from an id
+
+Returns the details of a review specified by its id.
+
+- Require Authentication: false
+
+- Request
+  - Methods: GET
+  - URL: /api/reviews/:reviewid
+  - Body: none
+
+- Successful Response
+  - Status Code: 200,
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+    }
+    ```
+
+- Error Response: Couldn't find a Review with the specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+        "message": "Review couldn't be found",
+        "statusCode": 404
+    }
+    ```
+
+
 ### Create a Review for a Business based on the Businesses id
 
 Create and return a new review for a business specified by id.
@@ -1026,7 +1101,7 @@ Create and return a new review for a business specified by id.
 
 - Request
   - Method: POST
-  - URL:
+  - URL: /api/businesses/:businessid/reviews
   - Body:
 
     ```json
@@ -1077,7 +1152,7 @@ Create and return a new image for a review specified by id
 
 - Request
   - Method: POST
-  - URL:
+  - URL: /api/reviews/:reviewid/images
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -1115,7 +1190,7 @@ Updates and returns an existing review.
 
 - Request
   - Method: PUT
-  - URL:
+  - URL: /api/reviews/:reviewid
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -1164,7 +1239,7 @@ Deletes an existing review.
 
 - Request
   - Method: DELETE
-  - URL:
+  - URL: /api/reviews/:reviewid
   - Body: none
 
 - Successful Response
