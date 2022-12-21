@@ -977,7 +977,7 @@ Returns all the reviews created by the current user.
                     {
                         "id": 1,
                         "user_id": 1,
-                        "business_id: 1,
+                        "business_id": 1,
                         "review_id": 1,
                         "caption": "The Food.",
                         "label": "Food",
@@ -1008,7 +1008,46 @@ Returns all the reviews specified by a user id.
     
     ```json
     {
-    }
+        "Reviews": [
+            {
+                "id": 1,
+                "business_id": 1
+                "user_id": 1,
+                "stars": 3,
+                "review": "This place rocks. Amazing service",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
+                "Owner": {
+                    "id": 1,
+                    "first_name": "John",
+                    "last_name": "Smith",
+                    "profile_name": "John S.",
+                    "profile_image": "url",
+                    "review_count": 1,
+                    "created_at": "2021-11-19 20:39:36",
+                },
+                "Business": {
+                    "id": 1,
+                    "user_id": 1,
+                    "name": "Starbucks",
+                    "address":,
+                    "city":,
+                    "postal_code":,
+                },
+                "Images": [
+                    {
+                        "id": 1,
+                        "user_id": 1,
+                        "business_id": 1,
+                        "review_id": 1,
+                        "caption": "The Food.",
+                        "label": "Food",
+                        "type": "Review"
+                    },
+                ]
+            },   
+        ]
+    } 
     ```
 
 - Error response: Couldn't find user with the specified id
@@ -1019,6 +1058,8 @@ Returns all the reviews specified by a user id.
 
     ```json
     {
+        "message": "User couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -1042,6 +1083,45 @@ Returns all the reviews specified by a business id.
 
     ```json
     {
+        "Reviews": [
+            {
+                "id": 1,
+                "business_id": 1
+                "user_id": 1,
+                "stars": 3,
+                "review": "This place rocks. Amazing service",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
+                "Owner": {
+                    "id": 1,
+                    "first_name": "John",
+                    "last_name": "Smith",
+                    "profile_name": "John S.",
+                    "profile_image": "url",
+                    "review_count": 1,
+                    "created_at": "2021-11-19 20:39:36",
+                },
+                "Business": {
+                    "id": 1,
+                    "user_id": 1,
+                    "name": "Starbucks",
+                    "address":,
+                    "city":,
+                    "postal_code":,
+                },
+                "Images": [
+                    {
+                        "id": 1,
+                        "user_id": 1,
+                        "business_id": 1,
+                        "review_id": 1,
+                        "caption": "The Food.",
+                        "label": "Food",
+                        "type": "Review"
+                    },
+                ]
+            },   
+        ]
     }
     ```
 
@@ -1053,6 +1133,8 @@ Returns all the reviews specified by a business id.
 
     ```json
     {
+        "message": "Business couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -1076,6 +1158,41 @@ Returns the details of a review specified by its id.
 
     ```json
     {
+        "id": 1,
+        "business_id": 1
+        "user_id": 1,
+        "stars": 3,
+        "review": "This place rocks. Amazing service",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36",
+        "Owner": {
+            "id": 1,
+            "first_name": "John",
+            "last_name": "Smith",
+            "profile_name": "John S.",
+            "profile_image": "url",
+            "review_count": 1,
+            "created_at": "2021-11-19 20:39:36",
+        },
+        "Business": {
+            "id": 1,
+            "user_id": 1,
+            "name": "Starbucks",
+            "address":,
+            "city":,
+            "postal_code":,
+        },
+        "Images": [
+            {
+                "id": 1,
+                "user_id": 1,
+                "business_id": 1,
+                "review_id": 1,
+                "caption": "The Food.",
+                "label": "Food",
+                "type": "Review"
+            },
+        ]
     }
     ```
 
@@ -1106,6 +1223,8 @@ Create and return a new review for a business specified by id.
 
     ```json
     {
+        "stars": 3,
+        "review": "This place rocks. Amazing service"
     }
     ```
 
@@ -1117,6 +1236,13 @@ Create and return a new review for a business specified by id.
 
     ```json
     {
+        "id": 1,
+        "business_id": 1,
+        "user_id": 1,
+        "stars": 3,
+        "review": "This place rocks. Amazing service",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -1128,6 +1254,12 @@ Create and return a new review for a business specified by id.
 
     ```json
     {
+        "message": "Validation Error",
+        "statusCode": 400,
+        "errors": {
+            "stars": "Stars must be an integer between 1 and 5",
+            "review": "Review is required"
+        }
     }
     ```
 
@@ -1139,6 +1271,8 @@ Create and return a new review for a business specified by id.
 
     ```json
     {
+        "message": "Business couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -1159,6 +1293,10 @@ Create and return a new image for a review specified by id
 
     ```json
     {
+        "image_url": "url",
+        "caption": "My Plate.",
+        "label": "Food",
+        "type": "Review"
     }
     ```
 
@@ -1169,6 +1307,16 @@ Create and return a new image for a review specified by id
   - Body:
     
     ```json
+    {
+        "id": 1,
+        "user_id": 1,
+        "business_id": 1,
+        "review_id": 1,
+        "image_url": "url",
+        "caption": "The food.",
+        "label": "Food",
+        "type": "Review"
+    }
     ```
 
 - Error response: Couldn't find a Review with the specified id
@@ -1178,6 +1326,10 @@ Create and return a new image for a review specified by id
   - Body:
 
     ```json
+    {
+        "message": "Review couldn't be found",
+        "statusCode": 404
+    }
     ```
 
 
@@ -1196,6 +1348,8 @@ Updates and returns an existing review.
   - Body:
     ```json
     {
+        "stars": 4,
+        "review": "This place is amazing and the best."
     }
     ```
 
@@ -1206,6 +1360,13 @@ Updates and returns an existing review.
   - Body:
     ```json
     {
+        "id": 1,
+        "business_id": 1,
+        "user_id": 1,
+        "stars": 4,
+        "review": "This place is amazing and the best",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -1216,6 +1377,12 @@ Updates and returns an existing review.
   - Body:
     ```json
     {
+        "message": "Validation Error",
+        "statusCode": 400,
+        "errors": {
+            "stars": "Stars must be an integer between 1 and 5",
+            "review": "Review is required"
+        }
     }
     ```
 
@@ -1226,6 +1393,8 @@ Updates and returns an existing review.
   - Body:
     ```json
     {
+        "message": "Review couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -1249,6 +1418,8 @@ Deletes an existing review.
   - Body:
     ```json
     {
+        "message": "Successfully deleted",
+        "statusCode": 200
     }
     ```
 
@@ -1259,6 +1430,8 @@ Deletes an existing review.
   - Body:
     ```json
     {
+        "message": "Review couldn't be found",
+        "statusCode": 404
     }
     ```
 
@@ -1274,7 +1447,7 @@ Returns all the business attributes that belong to a business specified by id.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/businesses/:businessid/businessattributes
   - Body: none
 
 - Successful Response
@@ -1415,7 +1588,7 @@ Returns all the business hours that belong to a business specified by id.
 
 - Request
   - Method: GET
-  - URL:
+  - URL: /api/businesses/:businessid/businesshours
   - Body: none
 
 - Successful Response
@@ -1555,7 +1728,7 @@ Returns all the business categories that belong to a business specified by id.
 
 - Request
   - Method: GET
-  - URL:
+  - URL:/api/businesses/:businessid/businesscategories
   - Body: none
 
 - Successful Response
