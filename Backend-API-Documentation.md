@@ -255,8 +255,8 @@ Returns the details of a user specified by its id.
         "location": "Los Angeles, CA",
         "review_count": 0,
         "profile_image": "url",
-        "created_up": "2021-11-19 20:39:36",
-        "updated_up": "2021-11-19 20:39:36"
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -313,8 +313,8 @@ Updates and returns an existing user.
         "location": "Los Angeles, CA",
         "review_count": 0,
         "profile_image": "url",
-        "created_up": "2021-11-19 20:39:36",
-        "updated_up": "2021-11-19 20:39:36"
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -431,8 +431,8 @@ Returns all businesses.
                 "latitude": 34.147630,
                 "longitude": -118.101799,
                 "description": "Best place to get coffee.",
-                "created_up": "2021-11-19 20:39:36",
-                "updated_up": "2021-11-19 20:39:36",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Images": [
@@ -484,8 +484,8 @@ Returns all the businesses created by the current user.
                 "latitude": 34.147630,
                 "longitude": -118.101799,
                 "description": "Best place to get coffee.",
-                "created_up": "2021-11-19 20:39:36",
-                "updated_up": "2021-11-19 20:39:36",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Images": [
@@ -537,8 +537,8 @@ Returns all the businesses from a user.
                 "latitude": 34.147630,
                 "longitude": -118.101799,
                 "description": "Best place to get coffee.",
-                "created_up": "2021-11-19 20:39:36",
-                "updated_up": "2021-11-19 20:39:36",
+                "created_at": "2021-11-19 20:39:36",
+                "updated_at": "2021-11-19 20:39:36",
                 "stars": 4.00,
                 "review_count": 25,
                 "Owner": {
@@ -608,8 +608,8 @@ Returns the details of a business specified by its id.
         "latitude": 34.147630,
         "longitude": -118.101799,
         "description": "Best place to get coffee.",
-        "created_up": "2021-11-19 20:39:36",
-        "updated_up": "2021-11-19 20:39:36",
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36",
         "stars": 4.00,
         "review_count": 25,
         "Owner": {
