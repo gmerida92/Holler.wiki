@@ -1754,7 +1754,7 @@ Returns all the business categories that belong to a business specified by id.
     ```
 
 
-### Create Business Categories
+### Create Business Categories for a Business based on the Businesses id
 
 Create and return new business categories for a business specified by id.
 
@@ -1807,7 +1807,7 @@ Create and return new business categories for a business specified by id.
     ```
 
 
-### Edit Business Categories
+### Edit Business Categories for a Business based on the Businesses id
 
 Update and return existing business categories.
 
