@@ -643,7 +643,7 @@ Returns the details of a business specified by its id.
     ```
 
 
-### Create a Business based on the businesses id
+### Create a Business
 
 Creates and returns a new business.
 
@@ -651,7 +651,7 @@ Creates and returns a new business.
 
 - Request
   - Method: POST
-  - URL: /api/businesses/:businessid
+  - URL: /api/businesses/
   - Headers:
     - Content-Type: application/json
   - Body:
