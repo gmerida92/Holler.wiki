@@ -969,9 +969,10 @@ Returns all the reviews created by the current user.
                     "id": 1,
                     "user_id": 1,
                     "name": "Starbucks",
-                    "address":,
-                    "city":,
-                    "postal_code":,
+                    "address": "2355 E Colorado Blvd",
+                    "city": "Pasedena",
+                    "state": "California"
+                    "postal_code": 91107,
                 },
                 "Images": [
                     {
@@ -1030,9 +1031,10 @@ Returns all the reviews specified by a user id.
                     "id": 1,
                     "user_id": 1,
                     "name": "Starbucks",
-                    "address":,
-                    "city":,
-                    "postal_code":,
+                    "address": "2355 E Colorado Blvd",
+                    "city": "Pasedena",
+                    "state": "California"
+                    "postal_code": 91107,
                 },
                 "Images": [
                     {
@@ -1105,9 +1107,10 @@ Returns all the reviews specified by a business id.
                     "id": 1,
                     "user_id": 1,
                     "name": "Starbucks",
-                    "address":,
-                    "city":,
-                    "postal_code":,
+                    "address": "2355 E Colorado Blvd",
+                    "city": "Pasedena",
+                    "state": "California",
+                    "postal_code": 91107,
                 },
                 "Images": [
                     {
@@ -1178,9 +1181,10 @@ Returns the details of a review specified by its id.
             "id": 1,
             "user_id": 1,
             "name": "Starbucks",
-            "address":,
-            "city":,
-            "postal_code":,
+            "address": "2355 E Colorado Blvd",
+            "city": "Pasedena",
+            "state": "California",
+            "postal_code": 91107,
         },
         "Images": [
             {
